@@ -47,7 +47,7 @@ Browse stations by genre and tune with the dial. Radio keeps playing while you u
 
 ## Movies and series
 
-Lists added as movies or series appear in their own sections, with TMDB posters and details where a title matches. Filter by category, genre and year. Series are organized into seasons and episodes from names such as `S01E02`, and playback resumes where you left off.
+Lists added as movies or series appear in their own sections, with TMDB posters and details (enter your own TMDB key under Ayarlar › Veriler) where a title matches. Filter by category, genre and year. Series are organized into seasons and episodes from names such as `S01E02`, and playback resumes where you left off.
 
 ![tv-film](images/tv-film.webp)
 

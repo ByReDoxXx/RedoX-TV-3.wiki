@@ -22,7 +22,7 @@ flutter build linux --release --dart-define-from-file=keys.json
 `keys.json` depoda yoktur ve hiçbir yere yüklenmemelidir:
 
 ```json
-{ "REDOX_DATA_KEY": "<şifreli veri paketlerinin anahtarı>", "TMDB_TOKEN": "<TMDB API belirteci>" }
+{ "REDOX_DATA_KEY": "<şifreli veri paketlerinin anahtarı>" }
 ```
 
 ## Test
