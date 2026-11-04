@@ -22,7 +22,7 @@ Kategori, Tür ve Yıl birlikte kullanılabilir.
 
 ## Film ayrıntısı
 
-Afiş, özet ve puan TMDB'den gelir; bunun için kendi TMDB anahtarınızı **Ayarlar › Veriler**'den girin. **İzle** filmi açar; yarıda bıraktığınız film Anasayfa'da bekler.
+Afiş, özet ve puan TMDB'den gelir; bunun için kendi TMDB anahtarınızı **Ayarlar › Veriler**'den girin. IMDb puanı için aynı yerden ücretsiz bir OMDb anahtarı girebilirsiniz. **İzle** filmi açar; yarıda bıraktığınız film Anasayfa'da bekler.
 
 ![tv-film-ayrinti](images/tv-film-ayrinti.webp)
 
