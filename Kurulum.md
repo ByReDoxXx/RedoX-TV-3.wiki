@@ -1,6 +1,6 @@
 # Kurulum
 
-Şu anda yayında hazır dosya yok; uygulama [kaynaktan derlenebilir](Gelistirici). Yeni sürüm yayımlandığında dosya adları şöyledir:
+Dosyaları [son sürüm sayfasından](https://github.com/ByReDoxXx/RedoX-TV-3/releases/latest) indirin.
 
 | Cihaz | Dosya |
 |---|---|

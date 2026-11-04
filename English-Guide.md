@@ -7,7 +7,7 @@ RedoX TV is an IPTV player for Android TV, tablet, phone and Windows. The interf
 
 ## Install
 
-There are no prebuilt files available right now; you can build the app from source (see the README).
+Download from the [latest release](https://github.com/ByReDoxXx/RedoX-TV-3/releases/latest).
 
 | Device | File |
 |---|---|
