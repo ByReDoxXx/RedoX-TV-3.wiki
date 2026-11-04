@@ -69,6 +69,8 @@ Options include quality, audio, subtitles, scale, sleep timer and stream info.
 
 ## Favorites and split screen
 
+Favorites are split into four tabs: TV (Televizyon), Radio (Radyo), Movies (Film) and Series (Dizi). Items added from your sources go to the tab that matches their list type. Use the search box to filter all tabs. On tablets and phones, drag and drop to reorder.
+
 Star channels and stations, reorder them, and watch 2 or 4 channels at once. Sound comes from the selected tile.
 
 ![tv-favoriler](images/tv-favoriler.webp)
