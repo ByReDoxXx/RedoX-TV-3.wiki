@@ -60,11 +60,17 @@ Lists added as movies or series appear in their own sections, with TMDB posters 
 
 ## Player
 
-Options include quality, audio, subtitles, scale, sleep timer and stream info.
+On TV, the bottom bar shows the program guide or progress bar with the end time, and buttons for channels, episodes, next episode, audio and subtitles, speed and start over. On phones and tablets, large play and skip buttons sit in the center, with swipe gestures, screen lock and an episode panel across all seasons. Before an episode ends, a "Next episode" card counts down. On Android TV the display switches to the video's frame rate when the TV supports it.
+
+See the [[Player]] page for every screen, gesture and key.
+
+![tv-oynatici-canli](images/tv-oynatici-canli.webp)
 
 ![tv-oynatici-film](images/tv-oynatici-film.webp)
 
-![tv-oynatici-secenek](images/tv-oynatici-secenek.webp)
+![tv-bolum-seridi](images/tv-bolum-seridi.webp)
+
+![tel-oynatici-dizi](images/tel-oynatici-dizi.webp)
 
 
 ## Favorites and split screen
@@ -88,6 +94,13 @@ With both devices on the same Wi-Fi, open **Diğer › Kumanda** (More › Remot
 
 ![tv-kumanda-kod](images/tv-kumanda-kod.webp)
 
+
+## Troubleshooting
+
+- **The TV goes black for a moment when a film starts or ends:** The display is switching to the film's refresh rate and back. This is expected; it does not happen on displays that offer only 60 Hz.
+- **Stutter on Android TV or Chromecast:** Update to the latest version. If your TV's own picture processing (motion smoothing) is on, try turning it off for comparison.
+- **A stream does not open:** Check your internet connection, try the next stream in the player, or refresh the list under Kaynaklar (Sources).
+- **Reporting a bug:** Save a report under **Ayarlar › Hakkında** (Settings › About) and send it through [GitHub Issues](https://github.com/ByReDoxXx/RedoX-TV-3/issues). Do not share passwords or private list addresses.
 
 ## Building from source
 

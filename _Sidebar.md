@@ -21,3 +21,4 @@
 
 **English**
 - [[English Guide|English-Guide]]
+- [[Player]]

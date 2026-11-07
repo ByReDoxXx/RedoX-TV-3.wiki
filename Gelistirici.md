@@ -25,6 +25,18 @@ flutter build linux --release --dart-define-from-file=keys.json
 { "REDOX_DATA_KEY": "<şifreli veri paketlerinin anahtarı>" }
 ```
 
+## Yamalı libmpv
+
+Android'de oynatıcı `media_kit_libs_android_video` paketinin libmpv'sini kullanır. Bu paketin yerel kopyası `third_party/media_kit_libs_android_video` altındadır ve `pubspec.yaml` içindeki `dependency_overrides` ile bağlanır.
+
+- Yama (`patches/mpv/redox_render_at_time.patch`), `vo_mediacodec_embed` çıkışının kareleri "hemen göster" yerine gösterim zamanıyla (`av_mediacodec_render_buffer_at_time`) vermesini sağlar. Chromecast'te karelerin yaklaşık %0,7'si ekrana gelmeden eziliyordu; yamayla ölçümde 0.
+- `android/local.properties` dosyasına `redox.libmpv.dir=<klasör>` yazılırsa o klasördeki `default-arm64-v8a.jar` ve `default-armeabi-v7a.jar` indirilen paketlerin yerine geçer. Yazılmazsa (örneğin GitHub Actions) paketin kendi kütüphanesi kullanılır.
+- Derleme adımları: `third_party/media_kit_libs_android_video/REDOX.md`. media_kit güncellenince yama yeniden uygulanıp derlenmelidir.
+
+## Ekran hızı
+
+TV'de film başlayınca `lib/core/playback/engine/display_rate.dart` ekranı filmin kare hızına geçirir (`flutter_displaymode` paketi). Mod değişince bazı TV'ler HDMI bağlantısını kısa süre keser ve cihaz varsayılan moduna dönebilir; bu yüzden geçişten sonra ekran 3 saniye arayla kontrol edilir ve gerekirse mod en çok 3 kez yeniden istenir.
+
 ## Test
 
 ```bash

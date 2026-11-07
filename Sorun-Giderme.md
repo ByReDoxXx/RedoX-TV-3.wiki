@@ -6,6 +6,15 @@
 - Oynatıcıda birden çok akış varsa sıradakini deneyin.
 - Liste adresinin süresi dolmuş olabilir: Kaynaklar'da listeyi açıp **Yenile**'ye basın.
 
+## Film açılırken ya da kapanırken TV ekranı kararıyor
+
+Android TV'de ekran filmin kare hızına geçer (örneğin 23,976 Hz) ve oynatıcıdan çıkınca eski moduna döner. Geçişte ekran 1–2 saniye kararabilir; bu beklenen davranıştır. Yalnız 60 Hz sunan ekranlarda olmaz. Ayrıntı: [[Oynatıcı|Oynatici]].
+
+## Android TV ya da Chromecast'te takılma
+
+- Son sürüme güncelleyin. Chromecast'teki kare kaybını gideren yamalı libmpv şimdilik yalnız kaynaktan derlenen sürümlerde var ([[Geliştirici notları|Gelistirici]]).
+- TV'nizin kendi görüntü işleme (hareket yumuşatma) ayarı açıksa karşılaştırma için kapatıp deneyin.
+
 ## "1 liste eklendi, N liste okunamadı"
 
 Sürüm 3.0.0'dan önce tek bir M3U adresi Toplu ekleme ile verilince görülüyordu. Sürümü güncelleyin ya da adresi **M3U / M3U8** ile ekleyin.

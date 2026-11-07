@@ -7,7 +7,7 @@ RedoX TV; canlı TV, radyo, film ve dizi listelerinizi tek uygulamada toplayan b
 
 > Bu wikideki ekran görüntülerinde örnek veri kullanılmıştır; kanal, film ve dizi adları gerçek değildir.
 
-**English speakers:** see the [[English Guide|English-Guide]].
+**English speakers:** see the [[English Guide|English-Guide]] and the [[Player]] page.
 
 ## Başlarken
 
@@ -24,7 +24,7 @@ RedoX TV; canlı TV, radyo, film ve dizi listelerinizi tek uygulamada toplayan b
 | [[Canlı TV ve EPG|Canli-TV]] | Kanallar, önizleme, yayın akışı |
 | [[Radyo]] | İstasyonlar, kadran, son çalan şarkılar |
 | [[Film ve dizi|Film-ve-Dizi]] | Kütüphane, süzgeçler, sezonlar |
-| [[Oynatıcı|Oynatici]] | Çubuk, seçenekler, tuşlar |
+| [[Oynatıcı|Oynatici]] | TV ve dokunmatik arayüz, bölümler, sonraki bölüm, ekran hızı, tuşlar |
 | [[Favoriler ve bölünmüş ekran|Favoriler-ve-Bolunmus-Ekran]] | Sıralama, 2 ve 4 kanal |
 | [[Ayarlar ve profiller|Ayarlar-ve-Profiller]] | Oynatıcı, altyazı, PIN, yedek |
 
